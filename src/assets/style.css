@@ -1,0 +1,33 @@
+h1{
+    background-color: rgb(224, 73, 106);
+    color: red;
+}
+
+.arrange{
+    
+    padding: 10px;
+    background-color: yellowgreen;
+
+}
+
+.show{
+    
+    padding: 10px;
+
+}
+.app{
+    text-align: center;
+    background-color: burlywood;
+}
+
+button{
+
+   border-radius: 10px;
+   padding: 10px;
+   margin: 10px,auto; 
+color: red;
+
+
+
+}
+  
